@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GoIT JS Homework 8 - Project Infrastructure and Web Storage (JS)
 JavaScript homework assignment for the GoIT course (Module 8). Topic: project infrastructure with Node.js, npm and Webpack (via parcel-project-template), JSON, and browser Web Storage.
 **What was done:**
@@ -29,3 +30,6 @@ JavaScript homework assignment for the GoIT course (Module 8). Topic: project in
 - Обмежено оновлення сховища форми до одного разу на 500 мс за допомогою `lodash.throttle`
 - Код відформатовано за допомогою Prettier
 - Зміни зафіксовані в репозиторії GitHub згідно з правилами використання Git, робоча сторінка розгорнута через GitHub Pages
+=======
+# goit-js-hw-10-2023
+>>>>>>> 1e598e40e2ef63c657451003c09175eed69da03a
