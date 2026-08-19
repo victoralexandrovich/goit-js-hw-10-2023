@@ -4,8 +4,8 @@
   "description": "",
   "homepage": "https://victoralexandrovich.github.io/goit-js-hw-10-2023",
   "scripts": {
-    "start": "parcel src/*.html",
-    "build": "parcel build src/*.html --public-url /goit-js-hw-10-2023/",
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url /goit-js-hw-10-2023/",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
   },
